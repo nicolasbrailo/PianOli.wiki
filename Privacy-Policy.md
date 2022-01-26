@@ -1,0 +1,1 @@
+PianOli respects your privacy. It does not collect or share any information about you or your device. You can view the full source code of PianOli at https://github.com/nicolasbrailo/PianOli.
